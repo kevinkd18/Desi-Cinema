@@ -24,6 +24,12 @@
   color: white;
 }
 
+@media screen and (max-width: 768px) {
+  .App-header {
+    font-size: calc(8px + 1.5vmin);
+  }
+}
+
 .App-link {
   color: #61dafb;
 }
